@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=TrailKeep
+Comment=Review camera cards and keep selected wildlife footage
+Exec=trailkeep
+Icon=trailkeep
+Terminal=false
+Categories=AudioVideo;Video;

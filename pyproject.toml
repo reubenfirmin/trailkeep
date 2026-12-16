@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trailkeep"
+version = "0.1.0"
+description = "Review trail camera cards and keep selected footage"
+requires-python = ">=3.11"
+dependencies = ["PySide6>=6.6"]
+
+[project.gui-scripts]
+trailkeep = "trailkeep.__main__:main"
+
+[tool.setuptools.package-data]
+trailkeep = ["trailkeep.png"]
+
+[tool.setuptools.data-files]
+"share/applications" = ["trailkeep.desktop"]
+"share/pixmaps" = ["trailkeep/trailkeep.png"]
